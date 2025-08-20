@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Building a Blog UI with React & Tailwind",
+    "excerpt": "Learn how to build a clean, Medium-style blog reading interface using React and Tailwind.",
+    "author": "Jane Doe",
+    "date": "2025-08-17",
+    "tags": ["React", "Tailwind", "UI"],
+    "banner": "https://cdn.sanity.io/images/b0qgweu1/production/a3a0546cbec2ef51daae8e63fde19df83b199191-1920x1080.png",
+    "content": "Building a blog UI with React and Tailwind CSS fundamentally involves combining React's component-based architecture with Tailwind's utility-first classes. Start by creating modular components like Header, Footer, PostCard, and CommentSection. This keeps your code maintainable and reusable. For managing blog data, you can use React's built-in hooks like useState and useEffect, or go for context API if you want to share state across multiple components. For navigation between posts, React Router is a great choice. Always keep accessibility in mind by using semantic HTML and proper ARIA labels. This ensures your blog is usable by everyone."
+  },
+  {
+    "id": 2,
+    "title": "Why Design Systems Matter",
+    "excerpt": "Design systems help keep your UI consistent and scalable. Let's explore why they are crucial.",
+    "author": "John Smith",
+    "date": "2025-08-10",
+    "tags": ["Design", "UI/UX"],
+    "banner": "https://miro.medium.com/v2/resize:fit:700/1*gVeix7yCrVfHOiZNyc391A.png",
+    "content": "A design system is more than just a set of colors and fonts. It provides a shared language between designers and developers, ensuring consistency across an entire product. With a well-defined system, teams save time by reusing components instead of reinventing them. This leads to scalability, as new features can be built quickly without breaking the existing design language. Popular companies like Google with Material Design or IBM with Carbon have proven how effective design systems are. If you are starting a project, investing in a design system early will pay off in the long run."
+  },
+  {
+    "id": 3,
+    "title": "Getting Started with Next.js",
+    "excerpt": "Next.js simplifies server-side rendering and static site generation. Here's how you can begin.",
+    "author": "Alice Johnson",
+    "date": "2025-07-22",
+    "tags": ["Next.js", "React", "Web Development"],
+    "banner": "https://codewithmosh.com/_next/image?url=https%3A%2F%2Fuploads.teachablecdn.com%2Fattachments%2F0dKhU49vRbiSSWknbHAR_1920X1357.jpg&w=3840&q=75",
+    "content": "Next.js is a React framework that helps you build fast and SEO-friendly applications. One of its biggest strengths is server-side rendering and static site generation, making your site load faster and rank better in search engines. Start by installing Next.js using create-next-app, which sets up everything for you. You can create pages inside the pages folder, and routing is handled automatically. For data fetching, Next.js provides getStaticProps and getServerSideProps, which allow you to decide how and when data should be fetched. If you are planning to build a blog, portfolio, or even an e-commerce store, Next.js is an excellent choice."
+  },
+  {
+    "id": 4,
+    "title": "Mastering State Management in React",
+    "excerpt": "State management can get tricky. Let's break down different approaches in React.",
+    "author": "Robert Brown",
+    "date": "2025-07-18",
+    "tags": ["React", "State Management"],
+    "banner": "https://reactjs.org/logo-og.png",
+    "content": "State management is one of the most important parts of building applications in React. For small apps, using useState and useReducer hooks is enough. But as the application grows, managing state across multiple components becomes challenging. This is where context API comes in handy, allowing you to share state globally. For very complex applications, third-party libraries like Redux, MobX, or Zustand provide powerful tools. Choosing the right approach depends on your project needs. Always aim for simplicity first, and adopt complex tools only when necessary."
+  },
+  {
+    "id": 5,
+    "title": "The Importance of Accessibility in Web Design",
+    "excerpt": "Accessibility ensures your website is usable by everyone, including people with disabilities.",
+    "author": "Sophia Martinez",
+    "date": "2025-07-05",
+    "tags": ["Web Design", "Accessibility"],
+    "banner": "https://dionarodrigues.dev/_next/image?url=%2Fimages%2Fblog%2Fweb-accessibility.jpg&w=3840&q=80",
+    "content": "Accessibility is not just a nice-to-have feature; it is a necessity. Making websites accessible means considering people with different abilities, such as visual or hearing impairments. Adding alt text to images, providing proper color contrast, and ensuring that your site is navigable using a keyboard are all basic steps towards accessibility. Tools like screen readers rely on semantic HTML elements to communicate content to users. Following guidelines like WCAG helps developers build inclusive experiences. Remember, an accessible website benefits everyone by improving usability."
+  },
+  {
+    "id": 6,
+    "title": "Optimizing Web Performance",
+    "excerpt": "A slow website can drive users away. Learn key strategies for improving performance.",
+    "author": "David Lee",
+    "date": "2025-06-28",
+    "tags": ["Performance", "Web Development"],
+    "banner": "https://media.geeksforgeeks.org/wp-content/cdn-uploads/20200504230050/7-Tips-For-Performances-Optimization-in-Web-Development.png",
+    "content": "Performance plays a crucial role in user experience. A fast-loading website keeps users engaged and improves conversions. Start by optimizing images using modern formats like WebP. Minify your CSS and JavaScript files to reduce load times. Implement lazy loading for images and videos, so they load only when needed. Use browser caching to avoid unnecessary re-downloads. Tools like Lighthouse or GTmetrix can help you audit and improve your site's performance. Remember, every second counts when it comes to user retention."
+  },
+  {
+    "id": 7,
+    "title": "Tailwind CSS Best Practices",
+    "excerpt": "Tailwind makes styling faster, but without best practices, your code can get messy.",
+    "author": "Emily Carter",
+    "date": "2025-06-15",
+    "tags": ["Tailwind", "CSS"],
+    "banner": "https://media.geeksforgeeks.org/wp-content/uploads/20231211135520/Tailwind-CSS.webp",
+    "content": "Tailwind CSS allows you to rapidly build custom designs without leaving your HTML. However, using it carelessly can result in unreadable code. To avoid this, make use of reusable components and extract repeated classes into utility files. Combine Tailwind with tools like clsx for conditional class management. For larger projects, consider using Tailwind's config file to define a consistent color palette, spacing, and typography. Following these practices ensures that your project remains clean, maintainable, and scalable."
+  },
+  {
+    "id": 8,
+    "title": "The Rise of Jamstack Architecture",
+    "excerpt": "Jamstack is changing how modern websites are built. Let's understand what makes it powerful.",
+    "author": "Michael Green",
+    "date": "2025-06-01",
+    "tags": ["Jamstack", "Web Architecture"],
+    "banner": "https://uxlthemes.com/demo/eternal/wp-content/uploads/sites/39/2024/09/jamstack.jpg",
+    "content": "Jamstack is a modern architecture designed to make websites faster, more secure, and easier to scale. The term stands for JavaScript, APIs, and Markup. Instead of relying on traditional monolithic servers, Jamstack separates the front end from the back end. This means developers can build static sites that fetch data from APIs, resulting in lightning-fast load times. Popular tools in the Jamstack ecosystem include Gatsby, Next.js, and Netlify. Companies are adopting Jamstack because it improves developer workflow and reduces infrastructure costs."
+  },
+  {
+    "id": 9,
+    "title": "Introduction to TypeScript",
+    "excerpt": "TypeScript adds static typing to JavaScript, making your code more reliable.",
+    "author": "Olivia White",
+    "date": "2025-05-20",
+    "tags": ["TypeScript", "JavaScript"],
+    "banner": "https://dotnettrickscloud.blob.core.windows.net/article/4720241213125408.png",
+    "content": "TypeScript is a superset of JavaScript that brings optional static typing. This helps developers catch errors during development instead of runtime. Installing TypeScript is easy, and it integrates seamlessly with most frameworks like React, Angular, and Vue. Features like interfaces, enums, and generics allow developers to write cleaner and safer code. The TypeScript compiler converts code back to plain JavaScript, ensuring compatibility with all browsers. For large applications, TypeScript reduces bugs and improves collaboration between teams."
+  },
+  {
+    "id": 10,
+    "title": "The Future of Artificial Intelligence",
+    "excerpt": "Artificial Intelligence is shaping industries and our daily lives. Let's see what lies ahead.",
+    "author": "William Scott",
+    "date": "2025-05-05",
+    "tags": ["AI", "Technology"],
+    "banner": "https://pg-p.ctme.caltech.edu/wp-content/uploads/sites/4/2023/03/future_of_ai.jpg",
+    "content": "Artificial Intelligence is no longer just a buzzword. From virtual assistants to self-driving cars, AI is deeply integrated into our world. Machine learning algorithms are becoming more advanced, allowing systems to analyze massive datasets and make predictions. In healthcare, AI is used for early disease detection. In finance, it helps in fraud detection and algorithmic trading. While AI brings opportunities, it also raises ethical concerns like data privacy and job displacement. The future will depend on how responsibly we adopt this technology."
+  }
+]
